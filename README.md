@@ -14,13 +14,12 @@
 <img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0-0969da?style=flat-square">
 </p>
 
-**Fork maintained by Shabbir Ezzy.** Original project by Eric Tech; based on Roamies by Ken Kai.
 
 [Website deployment guide](DEPLOY_VERCEL.md) · [Downloads](#downloads) · [Fork notice](FORK_NOTICE.md)
 
 </div>
 
-> **Attribution:** This is a fork of an existing open-source project. The inherited application code is not claimed as original work by this fork's maintainer. Upstream copyright notices, third-party credits and the AGPL-3.0 license are retained.
+
 
 ## Downloads
 
@@ -105,14 +104,4 @@ Data goes only to the model and services you choose. Read [PRIVACY.md](PRIVACY.m
 
 The website is a static page and is ready for Vercel. Follow [DEPLOY_VERCEL.md](DEPLOY_VERCEL.md). Update `site-config.js` if you use a different GitHub repository name.
 
-## Credits and license
 
-- Original Jarvis project and modifications: [Eric Tech](https://github.com/EricTechPro/jarvis)
-- Based on [Roamies](https://github.com/KenKaiii/Roamies) by Ken Kai
-- Agent framework: Ken Kai's [gg-framework](https://github.com/KenKaiii/gg-framework)
-- Artwork by Ken Kai
-- Fork maintainer: Shabbir Ezzy (website, deployment and distribution setup)
-- License: [AGPL-3.0](LICENSE). Share source when distributing covered modifications.
-- Other licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
-
-Not affiliated with Marvel, Disney or Valve. Please retain all original copyright, attribution and license notices when redistributing this fork.
