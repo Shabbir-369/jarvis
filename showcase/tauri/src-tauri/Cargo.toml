@@ -29,7 +29,7 @@ objc2-service-management = { version = "=0.3.2", default-features = false, featu
 futures-core = "=0.3.34"
 gtk = "=0.18.2"
 x11rb = "=0.14.0"
-zbus = "=6.5.0"
+zbus = "=6.6.0"
 
 [profile.release]
 lto = true
